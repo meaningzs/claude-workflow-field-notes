@@ -1,0 +1,17 @@
+{
+  "task_id": "synthetic-lesson-001",
+  "contract_revision": "contract-v1",
+  "producer_model": "fictional-provider-a/model-x",
+  "reviewer_model": "fictional-provider-b/model-y",
+  "artifact_revision": "artifact-v2",
+  "acceptance_criteria": ["timing", "artifact_count", "privacy"],
+  "review": {
+    "decision": "pass",
+    "reviewer_model": "fictional-provider-b/model-y",
+    "artifact_revision": "artifact-v2",
+    "fulfilled_criteria": ["timing", "artifact_count", "privacy"]
+  },
+  "status": "passed",
+  "publication_approved": false,
+  "destination": "fictional-project/archive"
+}
